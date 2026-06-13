@@ -1,13 +1,13 @@
 {
-  "name": "AFK Bot",
+  "name": "afk Bot",
   "bot-account": {
-    "username": "PerzaanLive",
+    "username": "technogamerz",
     "password": "",
-    "type": "offline"
+    "type": "online "
   },
   "server": {
-    "ip": "example.aternos.me",
-    "port": 92591,
+    "ip": "HardSMP-d3b2.aternos.me",
+    "port": 53179,
     "version": "1.21.1"
   },
   "position": {

@@ -6,8 +6,8 @@
     "type": "online "
   },
   "server": {
-    "ip": "HardSMP-d3b2.aternos.me",
-    "port": 53179,
+    "ip": 'hypersmp-v1.mcsh.gg",
+    "port": 25565,
     "version": "1.21.1"
   },
   "position": {
